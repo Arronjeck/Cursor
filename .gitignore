@@ -1,0 +1,41 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+*.cache
+*.dll
+*.exe
+*.pdb
+
+# React
+ReactApp/node_modules/
+ReactApp/build/
+ReactApp/.pnp
+ReactApp/.pnp.js
+ReactApp/coverage/
+ReactApp/.env.local
+ReactApp/.env.development.local
+ReactApp/.env.test.local
+ReactApp/.env.production.local
+ReactApp/npm-debug.log*
+ReactApp/yarn-debug.log*
+ReactApp/yarn-error.log*
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+test.html
+dev-mode.html
+
+# 开发模式标记
+.devmode
+

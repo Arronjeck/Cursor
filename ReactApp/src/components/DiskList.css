@@ -1,0 +1,25 @@
+.disk-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
+  gap: 20px;
+}
+
+.disk-list.empty {
+  background: rgba(255, 255, 255, 0.95);
+  padding: 60px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.disk-list.empty p {
+  color: #666;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .disk-list {
+    grid-template-columns: 1fr;
+  }
+}
+
